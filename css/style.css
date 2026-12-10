@@ -301,3 +301,12 @@ button.wide { width: 100%; margin-bottom: 14px; }
 #prefs-form { margin-bottom: 6px; }
 #settings-dialog { max-height: calc(100vh - 32px); overflow-y: auto; }
 body[data-wall="stars"], .swatch[data-wall="stars"] { background-color: var(--lilac); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M30 18l3.5 8.5 9 .7-6.9 5.9 2.2 8.9L30 37.2 22.2 42l2.2-8.9-6.9-5.9 9-.7z' fill='%23ffffff' fill-opacity='.8'/%3E%3Cpath d='M86 70l2.6 6.2 6.6.5-5 4.3 1.6 6.5L86 84l-5.8 3.5 1.6-6.5-5-4.3 6.6-.5z' fill='%23f6b8cf' fill-opacity='.75'/%3E%3Ccircle cx='92' cy='24' r='2.5' fill='%23ffffff' fill-opacity='.85'/%3E%3Ccircle cx='24' cy='92' r='2' fill='%23ffe3a3' fill-opacity='.9'/%3E%3Ccircle cx='60' cy='50' r='1.6' fill='%23ffffff' fill-opacity='.8'/%3E%3C/svg%3E"); }
+
+/* Calendar subscription (js/feed.js) */
+.feed p { margin: 4px 0 12px; color: var(--muted); font-size: 0.9rem; }
+.feed button.feed-show { width: 100%; margin-bottom: 14px; }
+.feed .feed-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.feed a.feed-button { display: inline-flex; flex: 1 1 200px; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 600; text-align: center; text-decoration: none; }
+.feed input { margin: 0 0 8px; font-size: 0.85rem; }
+.feed .feed-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 8px; color: var(--muted); font-size: 0.9rem; }
+.feed .feed-error { color: var(--no, var(--danger)); }
